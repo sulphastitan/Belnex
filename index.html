@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>BELNEX Automotive Horns — Disc &amp; Wind Tone Horn Manufacturer, Bengaluru</title>
+<meta name="description" content="BELNEX, from the house of Avirays Technologies — electromagnetic BLX Disc and BLX_W Wind Tone vehicle horns. 120 ±5 dB(A), 410/510 Hz, 12V–100V. Made in Bengaluru, India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #070C18; color: #EAEEF5; font-family: 'Space Grotesk', sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: #EAEEF5; text-decoration: none; }
+  a:hover { color: #E3A857; }
+  ::selection { background: #E3A857; color: #070C18; }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @keyframes eq { 0%, 100% { transform: scaleY(.3); } 50% { transform: scaleY(1); } }
+  @keyframes hornPulse { 0% { box-shadow: 0 0 0 0 rgba(227,168,87,.5); } 100% { box-shadow: 0 0 0 14px rgba(227,168,87,0); } }
+  input::placeholder, textarea::placeholder { color: #55617A; }
+</style>
+</helmet>
+
+<nav style="position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 clamp(18px,4vw,56px);height:74px;backdrop-filter:blur(14px);border-bottom:1px solid rgba(140,170,220,.14);background:rgba(7,12,24,.78)">
+  <a href="#top" style="display:flex;align-items:center;gap:12px">
+    <img src="assets/logo-mark.png" alt="Belnex mark" style="height:34px;width:auto">
+    <img src="assets/logo-text.png" alt="BELNEX" style="height:19px;width:auto">
+  </a>
+  <div style="display:flex;align-items:center;gap:clamp(14px,2vw,30px);font-size:14px;letter-spacing:.03em;flex-wrap:wrap;justify-content:flex-end">
+    <a href="#products" style="color:#9BA8C0" style-hover="color:#E3A857">Range</a>
+    <a href="#manufacturing" style="color:#9BA8C0" style-hover="color:#E3A857">Manufacturing</a>
+    <a href="#dealer" style="color:#9BA8C0" style-hover="color:#E3A857">Become a dealer</a>
+    <a href="#contact" style="color:#9BA8C0" style-hover="color:#E3A857">Contact</a>
+    <a href="catalogue/BELNEX-Catalogue-2026.pdf" download="BELNEX-Catalogue-2026.pdf" style="display:inline-flex;align-items:center;gap:8px;padding:10px 20px;background:{{ accent }};color:#070C18;font-weight:600;border-radius:2px" style-hover="background:#F2C57C;color:#070C18">Catalogue ↓</a>
+  </div>
+</nav>
+
+<header id="top" data-screen-label="Hero" style="position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));align-items:center;gap:clamp(30px,4vw,64px);padding:clamp(44px,7vw,104px) clamp(18px,4vw,56px);background:radial-gradient(120% 130% at 15% 0%, #16224A 0%, #0B1330 45%, #070C18 100%);overflow:hidden">
+  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(140,170,220,.055) 1px, transparent 1px),linear-gradient(90deg, rgba(140,170,220,.055) 1px, transparent 1px);background-size:64px 64px;pointer-events:none"></div>
+  <div style="position:relative;display:flex;flex-direction:column;gap:26px;max-width:640px">
+    <div style="display:flex;align-items:center;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:#8B9BB8">
+      <span style="width:7px;height:7px;background:{{ accent }};border-radius:50%"></span>
+      <span>FROM THE HOUSE OF AVIRAYS · MADE IN INDIA</span>
+    </div>
+    <h1 style="margin:0;font-size:clamp(42px,5.6vw,82px);line-height:1.02;font-weight:700;letter-spacing:-.025em">Sound with<br><span style="color:{{ accent }}">sense.</span></h1>
+    <p style="margin:0;font-size:17px;line-height:1.65;color:#A6B2C8;max-width:48ch;text-wrap:pretty">BELNEX builds electromagnetic vehicle horns — the BLX Disc and BLX_W Wind Tone ranges — wound, riveted, calibrated and 100% sound-tested on our own line in Bengaluru.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a href="#products" style="display:inline-block;padding:14px 30px;background:{{ accent }};color:#070C18;font-weight:600;font-size:15px;border-radius:2px" style-hover="background:#F2C57C;color:#070C18">See the range</a>
+      <a href="#dealer" style="display:inline-block;padding:14px 30px;border:1px solid rgba(160,185,225,.28);color:#EAEEF5;font-size:15px;border-radius:2px" style-hover="border-color:#E3A857;color:#E3A857">Become a dealer</a>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;border:1px solid rgba(160,185,225,.16);border-radius:2px;width:fit-content;background:rgba(10,17,38,.5)">
+      <div style="padding:14px 22px;border-right:1px solid rgba(160,185,225,.16)">
+        <div style="font-size:22px;font-weight:700">120 ±5</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#8B9BB8;letter-spacing:.1em">dB(A) OUTPUT</div>
+      </div>
+      <div style="padding:14px 22px;border-right:1px solid rgba(160,185,225,.16)">
+        <div style="font-size:22px;font-weight:700">410 / 510</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#8B9BB8;letter-spacing:.1em">Hz FREQUENCIES</div>
+      </div>
+      <div style="padding:14px 22px">
+        <div style="font-size:22px;font-weight:700">12 – 100</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#8B9BB8;letter-spacing:.1em">VOLT OPTIONS</div>
+      </div>
+    </div>
+  </div>
+  <div style="position: relative; width: 100%; aspect-ratio: 4/3; min-height: 260px; max-height: 66vh; overflow: hidden; border-radius: 6px; border: 1px solid rgba(160,185,225,.18)">
+    <img alt="BELNEX disc and wind tone horn range on the test bench" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center" src="assets/belnex-hero.webp">
+    <div style="position:absolute;left:16px;top:16px;padding:10px 14px;background:rgba(7,12,24,.82);border:1px solid rgba(160,185,225,.22);border-radius:3px;font-family:'IBM Plex Mono',monospace">
+      <div style="font-size:10px;letter-spacing:.2em;color:{{ accent }};margin-bottom:4px">ACOUSTIC OUTPUT</div>
+      <div style="font-size:13px;color:#EAEEF5">Upto 115 dB(A) · 12V – 80V</div>
+    </div>
+  </div>
+</header>
+
+<div style="overflow:hidden;border-top:1px solid rgba(140,170,220,.14);border-bottom:1px solid rgba(140,170,220,.14);background:#0A1024;padding:14px 0">
+  <div style="display:flex;gap:56px;width:max-content;animation:marquee 30s linear infinite;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:#6E7C97;white-space:nowrap">
+    <span>12 MODELS · BLX DISC &amp; BLX_W WIND TONE</span><span>100% SOUND-TESTED BEFORE DESPATCH</span><span>COIL WINDING IN-HOUSE</span><span>AIR-GAP CALIBRATION</span><span>TIER-1 MANUFACTURING LINEAGE</span><span>MADE IN INDIA</span>
+    <span>12 MODELS · BLX DISC &amp; BLX_W WIND TONE</span><span>100% SOUND-TESTED BEFORE DESPATCH</span><span>COIL WINDING IN-HOUSE</span><span>AIR-GAP CALIBRATION</span><span>TIER-1 MANUFACTURING LINEAGE</span><span>MADE IN INDIA</span>
+  </div>
+</div>
+
+<section id="products" data-screen-label="Product range" style="padding:clamp(54px,7vw,110px) clamp(18px,4vw,56px);background:linear-gradient(180deg,#070C18 0%,#0A1126 100%)">
+  <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:30px">
+    <div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:{{ accent }};margin-bottom:12px">PRODUCT RANGE · CATALOGUE V2</div>
+      <h2 style="margin:0 0 10px;font-size:clamp(32px,3.8vw,54px);font-weight:700;letter-spacing:-.025em">Twelve models. One standard.</h2>
+      <p style="margin:0;font-size:14px;color:#8B9BB8;font-family:'IBM Plex Mono',monospace;letter-spacing:.04em">FREQUENCIES 410 / 510 Hz&nbsp;&nbsp;·&nbsp;&nbsp;VOLTAGE 12V, 24V, 36V, 48V, 80V, 100V&nbsp;&nbsp;·&nbsp;&nbsp;SINGLE OR SET</p>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <sc-for list="{{ filters }}" as="f" hint-placeholder-count="3">
+        <button onClick="{{ f.select }}" style="padding:11px 20px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.1em;background:{{ f.bg }};color:{{ f.fg }};border:1px solid {{ f.border }};border-radius:2px;cursor:pointer" style-hover="border-color:#E3A857">{{ f.label }}</button>
+      </sc-for>
+    </div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(288px,1fr));gap:20px">
+    <sc-for list="{{ products }}" as="p" hint-placeholder-count="12">
+      <a href="#dealer" style="display:flex;flex-direction:column;padding:26px;background:linear-gradient(180deg,rgba(160,185,225,.07) 0%,rgba(160,185,225,.02) 100%);border:1px solid rgba(160,185,225,.16);border-radius:6px;color:#EAEEF5;transform:translateY(0);transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease;cursor:pointer" style-hover="transform:translateY(-6px);border-color:rgba(227,168,87,.65);box-shadow:0 20px 50px rgba(0,0,0,.5), 0 0 0 1px rgba(227,168,87,.22);color:#EAEEF5">
+        <div style="display:flex;align-items:center;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.18em;color:#7A88A3">
+          <span>{{ p.index }}</span>
+          <span style="color:{{ accent }}">{{ p.family }}</span>
+        </div>
+        <div style="position:relative;height:178px;display:flex;align-items:center;justify-content:center;margin:6px 0 18px;background:radial-gradient(65% 75% at 50% 50%, rgba(160,185,225,.09) 0%, transparent 100%)">
+          <img src="{{ p.img }}" alt="{{ p.name }} horn" style="width:auto;height:auto;max-width:80%;max-height:100%;object-fit:contain">
+          <sc-if value="{{ p.idle }}" hint-placeholder-val="{{ true }}">
+            <span role="button" tabIndex="0" aria-label="Play {{ p.name }} horn sound" title="Hear this horn" onClick="{{ p.play }}" style="position:absolute;right:0;bottom:0;display:inline-flex;align-items:center;gap:8px;padding:9px 13px;background:rgba(7,12,24,.72);border:1px solid rgba(160,185,225,.22);border-radius:2px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.16em;color:#9BA8C0;cursor:pointer" style-hover="border-color:#E3A857;color:#E3A857;background:rgba(7,12,24,.9)">
+              <span style="display:block;width:0;height:0;border-style:solid;border-width:4.5px 0 4.5px 7px;border-color:transparent transparent transparent currentColor"></span>
+              <span>SOUND</span>
+            </span>
+          </sc-if>
+          <sc-if value="{{ p.isPlaying }}" hint-placeholder-val="{{ false }}">
+            <span role="button" tabIndex="0" aria-label="Stop {{ p.name }} horn sound" title="Stop" onClick="{{ p.play }}" style="position:absolute;right:0;bottom:0;display:inline-flex;align-items:center;gap:10px;padding:9px 13px;background:{{ accent }};border:1px solid {{ accent }};border-radius:2px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.16em;color:#070C18;cursor:pointer;animation:hornPulse 1s ease-out infinite" style-hover="background:#F2C57C">
+              <span style="display:inline-flex;align-items:flex-end;gap:2px;height:10px">
+                <span style="display:block;width:2px;height:10px;background:#070C18;transform-origin:bottom;animation:eq .5s ease-in-out infinite"></span>
+                <span style="display:block;width:2px;height:10px;background:#070C18;transform-origin:bottom;animation:eq .5s ease-in-out .16s infinite"></span>
+                <span style="display:block;width:2px;height:10px;background:#070C18;transform-origin:bottom;animation:eq .5s ease-in-out .32s infinite"></span>
+              </span>
+              <span>STOP</span>
+              <span style="display:block;width:8px;height:8px;background:#070C18"></span>
+            </span>
+          </sc-if>
+        </div>
+        <h3 style="margin:0 0 4px;font-size:23px;font-weight:700;letter-spacing:.01em">{{ p.upper }}</h3>
+        <p style="margin:0 0 20px;font-size:13px;color:#8B9BB8">{{ p.typeLabel }}</p>
+        <ul style="list-style:none;margin:0 0 20px;padding:0;display:flex;flex-direction:column;gap:11px;font-size:14px;color:#C6CFDF">
+          <li style="display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(160,185,225,.13);padding-bottom:9px"><span style="color:#7A88A3">Diameter</span><span style="font-family:'IBM Plex Mono',monospace">{{ p.dia }}</span></li>
+          <li style="display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(160,185,225,.13);padding-bottom:9px"><span style="color:#7A88A3">Voltage</span><span style="font-family:'IBM Plex Mono',monospace">12 / 24V</span></li>
+          <li style="display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(160,185,225,.13);padding-bottom:9px"><span style="color:#7A88A3">Part no.</span><span style="font-family:'IBM Plex Mono',monospace;text-align:right">{{ p.partNo }}</span></li>
+          <li style="display:flex;justify-content:space-between;gap:12px"><span style="color:#7A88A3">Format</span><span style="font-family:'IBM Plex Mono',monospace">Single / Set</span></li>
+        </ul>
+        <span style="margin-top:auto;font-size:13px;font-weight:500;letter-spacing:.03em;color:{{ accent }}">Enquire →</span>
+      </a>
+    </sc-for>
+  </div>
+  <p style="margin:26px 0 0;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#6E7C97;letter-spacing:.08em;text-align:center">ALL MODELS 120 ±5 dB(A) · PRICES ON THE DEALER PRICE LIST — REQUEST IT BELOW · PRODUCT IMAGES FOR ILLUSTRATION ONLY</p>
+</section>
+
+<section id="manufacturing" data-screen-label="Manufacturing" style="padding:clamp(54px,7vw,110px) clamp(18px,4vw,56px);background:#0A1024;border-top:1px solid rgba(140,170,220,.14);border-bottom:1px solid rgba(140,170,220,.14)">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:clamp(32px,5vw,80px);align-items:start">
+    <div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:{{ accent }};margin-bottom:12px">THE MANUFACTURER</div>
+      <h2 style="margin:0 0 20px;font-size:clamp(30px,3.6vw,50px);font-weight:700;letter-spacing:-.025em;text-wrap:pretty">Avirays builds it. BELNEX is how you buy it.</h2>
+      <p style="margin:0 0 16px;font-size:16px;line-height:1.7;color:#A6B2C8;text-wrap:pretty">Avirays Technologies Pvt. Ltd. has manufactured electromagnetic horns in Bengaluru for over eleven years, supplying Tier-1 companies to drawing. BELNEX is our own brand for the aftermarket — the same line, the same tooling, the same sound test.</p>
+      <p style="margin:0 0 26px;font-size:16px;line-height:1.7;color:#A6B2C8;text-wrap:pretty">Coil winding, riveting, air-gap calibration and acoustic testing are all controlled in-house, so the tone a horn ships with is the tone it keeps.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px">
+        <div style="padding:22px 20px;border:1px solid rgba(160,185,225,.16);border-radius:4px">
+          <div style="font-size:clamp(32px,3.4vw,46px);font-weight:700;color:{{ accent }};line-height:1">20+</div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#8B9BB8;letter-spacing:.12em;margin-top:8px">MODELS IN PRODUCTION</div>
+        </div>
+        <div style="padding:22px 20px;border:1px solid rgba(160,185,225,.16);border-radius:4px">
+          <div style="font-size:clamp(32px,3.4vw,46px);font-weight:700;color:{{ accent }};line-height:1">11+</div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#8B9BB8;letter-spacing:.12em;margin-top:8px">YEARS MANUFACTURING</div>
+        </div>
+        <div style="padding:22px 20px;border:1px solid rgba(160,185,225,.16);border-radius:4px">
+          <div style="font-size:clamp(32px,3.4vw,46px);font-weight:700;color:{{ accent }};line-height:1">100%</div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#8B9BB8;letter-spacing:.12em;margin-top:8px">SOUND-TESTED</div>
+        </div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px">
+      <div style="padding:26px;border:1px solid rgba(160,185,225,.16);border-radius:4px;background:rgba(160,185,225,.03)">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#8B9BB8;letter-spacing:.14em;margin-bottom:10px">01 · COIL WINDING</div>
+        <p style="margin:0;font-size:14px;line-height:1.6;color:#C6CFDF">Wound in-house on tooling we built ourselves, to Tier-1 drawing tolerances.</p>
+      </div>
+      <div style="padding:26px;border:1px solid rgba(160,185,225,.16);border-radius:4px;background:rgba(160,185,225,.03)">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#8B9BB8;letter-spacing:.14em;margin-bottom:10px">02 · RIVETING</div>
+        <p style="margin:0;font-size:14px;line-height:1.6;color:#C6CFDF">Mechanically fixed assemblies that hold acoustic geometry under vibration.</p>
+      </div>
+      <div style="padding:26px;border:1px solid rgba(160,185,225,.16);border-radius:4px;background:rgba(160,185,225,.03)">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#8B9BB8;letter-spacing:.14em;margin-bottom:10px">03 · AIR-GAP CALIBRATION</div>
+        <p style="margin:0;font-size:14px;line-height:1.6;color:#C6CFDF">Every unit calibrated to hit 410 / 510 Hz — not binned, not averaged.</p>
+      </div>
+      <div style="padding:26px;border:1px solid {{ accent }};border-radius:4px;background:rgba(227,168,87,.07)">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:{{ accent }};letter-spacing:.14em;margin-bottom:10px">04 · SOUND TEST</div>
+        <p style="margin:0;font-size:14px;line-height:1.6;color:#C6CFDF">100% of units acoustically tested before despatch. No sampling.</p>
+      </div>
+      <div style="grid-column:1 / -1;display:flex;gap:10px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em">
+        <span style="padding:9px 14px;border:1px solid rgba(160,185,225,.2);border-radius:2px;color:#C6CFDF">OEM / TIER-1 SUPPLY</span>
+        <span style="padding:9px 14px;border:1px solid rgba(160,185,225,.2);border-radius:2px;color:#C6CFDF">AFTERMARKET DISTRIBUTION</span>
+        <span style="padding:9px 14px;border:1px solid rgba(160,185,225,.2);border-radius:2px;color:#C6CFDF">BENGALURU, INDIA</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="dealer" data-screen-label="Become a dealer" style="padding:clamp(54px,7vw,110px) clamp(18px,4vw,56px)">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:clamp(32px,5vw,72px);align-items:start">
+    <div style="display:flex;flex-direction:column;gap:24px">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:{{ accent }};margin-bottom:12px">BECOME A DEALER</div>
+        <h2 style="margin:0 0 16px;font-size:clamp(30px,3.6vw,50px);font-weight:700;letter-spacing:-.025em">Stock BELNEX at your counter.</h2>
+        <p style="margin:0;font-size:16px;line-height:1.7;color:#A6B2C8;max-width:46ch;text-wrap:pretty">Tell us your firm and city and we'll send the current price list — distributor, dealer and MRP columns — along with pack quantities, freight and warranty terms.</p>
+      </div>
+      <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;font-size:15px;color:#C6CFDF">
+        <li style="display:flex;gap:12px"><span style="color:{{ accent }}">—</span><span>Three-tier pricing so your margin is clear at a glance.</span></li>
+        <li style="display:flex;gap:12px"><span style="color:{{ accent }}">—</span><span>Single or set packing, BELNEX-branded cartons.</span></li>
+        <li style="display:flex;gap:12px"><span style="color:{{ accent }}">—</span><span>Voltage variants to order: 24V, 36V, 48V, 80V, 100V.</span></li>
+        <li style="display:flex;gap:12px"><span style="color:{{ accent }}">—</span><span>Counter material and shop branding for volume accounts.</span></li>
+      </ul>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a href="{{ waLink }}" target="_blank" style="display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border:1px solid rgba(160,185,225,.28);border-radius:2px;font-size:15px;color:#EAEEF5" style-hover="border-color:#E3A857;color:#E3A857">WhatsApp us</a>
+        <a href="catalogue/BELNEX-Catalogue-2026.pdf" download="BELNEX-Catalogue-2026.pdf" style="display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border:1px solid rgba(160,185,225,.28);border-radius:2px;font-size:15px;color:#EAEEF5" style-hover="border-color:#E3A857;color:#E3A857">Download catalogue ↓</a>
+      </div>
+    </div>
+    <form onSubmit="{{ submitForm }}" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;padding:clamp(22px,3vw,38px);background:#0B1226;border:1px solid rgba(160,185,225,.18);border-radius:6px">
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <label for="d-name" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;color:#8B9BB8">NAME *</label>
+        <input id="d-name" name="name" required="required" style="width:100%;min-width:0;box-sizing:border-box;padding:13px 14px;background:#070C18;border:1px solid rgba(160,185,225,.2);border-radius:2px;color:#EAEEF5;font-family:'Space Grotesk',sans-serif;font-size:15px;outline:none" style-focus="border-color:#E3A857">
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <label for="d-firm" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;color:#8B9BB8">FIRM *</label>
+        <input id="d-firm" name="firm" required="required" style="width:100%;min-width:0;box-sizing:border-box;padding:13px 14px;background:#070C18;border:1px solid rgba(160,185,225,.2);border-radius:2px;color:#EAEEF5;font-family:'Space Grotesk',sans-serif;font-size:15px;outline:none" style-focus="border-color:#E3A857">
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <label for="d-city" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;color:#8B9BB8">CITY *</label>
+        <input id="d-city" name="city" required="required" style="width:100%;min-width:0;box-sizing:border-box;padding:13px 14px;background:#070C18;border:1px solid rgba(160,185,225,.2);border-radius:2px;color:#EAEEF5;font-family:'Space Grotesk',sans-serif;font-size:15px;outline:none" style-focus="border-color:#E3A857">
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <label for="d-phone" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;color:#8B9BB8">PHONE *</label>
+        <input id="d-phone" name="phone" required="required" style="width:100%;min-width:0;box-sizing:border-box;padding:13px 14px;background:#070C18;border:1px solid rgba(160,185,225,.2);border-radius:2px;color:#EAEEF5;font-family:'Space Grotesk',sans-serif;font-size:15px;outline:none" style-focus="border-color:#E3A857">
+      </div>
+      <div style="grid-column:1 / -1;display:flex;flex-direction:column;gap:8px">
+        <label for="d-req" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;color:#8B9BB8">REQUIREMENT *</label>
+        <textarea id="d-req" name="requirement" required="required" rows="5" placeholder="Models, monthly quantity, voltage, dealer or distributor…" style="width:100%;min-width:0;box-sizing:border-box;padding:13px 14px;background:#070C18;border:1px solid rgba(160,185,225,.2);border-radius:2px;color:#EAEEF5;font-family:'Space Grotesk',sans-serif;font-size:15px;outline:none;resize:vertical" style-focus="border-color:#E3A857"></textarea>
+      </div>
+      <div style="grid-column:1 / -1;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+        <button type="submit" style="padding:14px 32px;background:{{ accent }};color:#070C18;font-weight:600;font-size:15px;border:none;border-radius:2px;cursor:pointer;font-family:'Space Grotesk',sans-serif" style-hover="background:#F2C57C">{{ submitLabel }}</button>
+        <span style="font-size:13px;color:{{ statusColor }}">{{ statusMsg }}</span>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section id="contact" data-screen-label="Contact" style="padding:clamp(54px,7vw,100px) clamp(18px,4vw,56px);background:#0A1024;border-top:1px solid rgba(140,170,220,.14)">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(28px,4vw,56px);align-items:stretch">
+    <div style="display:flex;flex-direction:column;gap:22px">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:{{ accent }};margin-bottom:12px">CONTACT</div>
+        <h2 style="margin:0;font-size:clamp(28px,3.2vw,44px);font-weight:700;letter-spacing:-.025em">Talk horns with us.</h2>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:15px;font-size:15px">
+        <div style="display:flex;gap:14px"><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7A88A3;letter-spacing:.12em;width:74px;padding-top:3px">EMAIL</span><a href="mailto:info@belnex.in" style="color:#EAEEF5" style-hover="color:#E3A857">info@belnex.in</a></div>
+        <div style="display:flex;gap:14px"><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7A88A3;letter-spacing:.12em;width:74px;padding-top:3px">PHONE</span><span style="display:flex;flex-direction:column;gap:4px"><a href="tel:+918867114854" style="color:#EAEEF5" style-hover="color:#E3A857">+91 88671 14854</a><a href="tel:+917975521427" style="color:#EAEEF5" style-hover="color:#E3A857">+91 79755 21427</a></span></div>
+        <div style="display:flex;gap:14px"><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7A88A3;letter-spacing:.12em;width:74px;padding-top:3px">ADDRESS</span><span style="color:#A6B2C8;line-height:1.6;max-width:34ch">Avirays Technologies Pvt. Ltd., 1525, Magadi Main Road, Sunkadakatte, Bengaluru, Karnataka 560091</span></div>
+        <div style="display:flex;gap:14px"><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7A88A3;letter-spacing:.12em;width:74px;padding-top:3px">HOURS</span><span style="color:#A6B2C8">Mon – Sat · 9:30 – 18:30 IST</span></div>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a href="{{ waLink }}" target="_blank" style="display:inline-block;padding:13px 26px;background:{{ accent }};color:#070C18;font-weight:600;font-size:15px;border-radius:2px" style-hover="background:#F2C57C;color:#070C18">Chat on WhatsApp</a>
+        <a href="mailto:info@belnex.in" style="display:inline-block;padding:13px 26px;border:1px solid rgba(160,185,225,.28);border-radius:2px;font-size:15px;color:#EAEEF5" style-hover="border-color:#E3A857;color:#E3A857">Email us</a>
+      </div>
+    </div>
+    <div style="min-height:320px;border:1px solid rgba(160,185,225,.18);border-radius:6px;overflow:hidden">
+      <iframe title="BELNEX — Avirays Technologies, Sunkadakatte, Bengaluru" src="https://www.google.com/maps?q=1525%20Magadi%20Main%20Road%2C%20Sunkadakatte%2C%20Bengaluru%2C%20Karnataka%20560091&amp;output=embed" style="width:100%;height:100%;min-height:320px;border:0;display:block;filter:grayscale(.35) contrast(1.05) brightness(.85)" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer style="display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:30px clamp(18px,4vw,56px);border-top:1px solid rgba(140,170,220,.14)">
+  <div style="display:flex;align-items:center;gap:12px">
+    <img src="assets/logo-mark.png" alt="Belnex mark" style="height:26px;width:auto">
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#6E7C97;letter-spacing:.12em">© 2026 AVIRAYS TECHNOLOGIES PVT. LTD.</span>
+  </div>
+  <div style="display:flex;gap:22px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em">
+    <a href="catalogue/BELNEX-Catalogue-2026.pdf" download="BELNEX-Catalogue-2026.pdf" style="color:#8B9BB8" style-hover="color:#E3A857">CATALOGUE PDF</a>
+    <a href="https://belnex.in" style="color:#8B9BB8" style-hover="color:#E3A857">BELNEX.IN</a>
+    <a href="https://avirays.com" style="color:#8B9BB8" style-hover="color:#E3A857">AVIRAYS.COM</a>
+    <span style="color:#6E7C97">MADE IN INDIA</span>
+  </div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;accent&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#E3A857&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;options&quot;:[&quot;#E3A857&quot;,&quot;#7FA8E8&quot;,&quot;#D64541&quot;,&quot;#9AA3AD&quot;],&quot;section&quot;:&quot;Brand&quot;},&quot;contactEmail&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;info@belnex.in&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact&quot;},&quot;whatsapp&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;918867114854&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact&quot;}}">
+class Component extends DCLogic {
+  state = { filter: 'All', sending: false, status: '', ok: true, playing: null };
+  catalogue() {
+    return [
+      { name: 'Maximus', type: 'DISC', dia: '74mm', img: 'assets/horn-1.png', partNo: 'BX74-DHT / BX74-DP' },
+      { name: 'Surge', type: 'DISC', dia: '74mm', img: 'assets/horn-2.png', partNo: 'On request' },
+      { name: 'Sentinel', type: 'DISC', dia: '82mm', img: 'assets/horn-3.png', partNo: 'On request' },
+      { name: 'Appolo', type: 'DISC', dia: '90mm', img: 'assets/horn-4.png', partNo: 'BX90-DHT / BX90-DP' },
+      { name: 'Bison', type: 'DISC', dia: '95mm', img: 'assets/horn-5.png', partNo: 'BX95-DHT / BX95-DP' },
+      { name: 'Thunder', type: 'DISC', dia: '97mm', img: 'assets/horn-6.png', partNo: 'On request' },
+      { name: 'Apex', type: 'DISC', dia: '100mm', img: 'assets/horn-7.png', partNo: 'On request' },
+      { name: 'Blaze', type: 'DISC', dia: '100mm', img: 'assets/horn-8.png', partNo: 'BX100-DHT / BX100-DP' },
+      { name: 'Raptor', type: 'DISC', dia: '125mm', img: 'assets/horn-9.png', partNo: 'BX125-DHT / BX125-DP' },
+      { name: 'Mammoth', type: 'DISC', dia: '150mm', img: 'assets/horn-10.png', partNo: 'On request', label: 'Supertone Disc' },
+      { name: 'Olympus', type: 'WIND', dia: '82mm', img: 'assets/horn-11.png', partNo: 'BX82-WHT / BX82-WP' },
+      { name: 'Fortis', type: 'WIND', dia: '82mm', img: 'assets/horn-12.png', partNo: 'On request' }
+    ].map((p, i) => ({
+      ...p,
+      index: String(i + 1).padStart(2, '0'),
+      upper: p.name.toUpperCase(),
+      family: p.type === 'DISC' ? 'BLX DISC' : 'BLX_W WIND TONE',
+      typeLabel: p.label || (p.type === 'DISC' ? 'Disc Horn' : 'Wind Tone Snail Horn')
+    }));
+  }
+  playHorn = (name) => (e) => {
+    if (!e || e.isTrusted === false) return;
+    e.preventDefault(); e.stopPropagation();
+    if (this.state.playing === name) { this.stopHorn(); return; }
+    this.stopHorn();
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    if (!this.ac) this.ac = new AC();
+    const ac = this.ac;
+    if (ac.state === 'suspended') ac.resume();
+    const t = ac.currentTime;
+    const dur = 1.15;
+    const master = ac.createGain();
+    master.gain.setValueAtTime(0, t);
+    master.gain.linearRampToValueAtTime(0.5, t + 0.035);
+    master.gain.setValueAtTime(0.5, t + dur - 0.12);
+    master.gain.linearRampToValueAtTime(0, t + dur);
+    const lp = ac.createBiquadFilter();
+    lp.type = 'lowpass';
+    lp.frequency.setValueAtTime(4200, t);
+    lp.Q.value = 0.7;
+    const hp = ac.createBiquadFilter();
+    hp.type = 'highpass';
+    hp.frequency.value = 220;
+    master.connect(lp); lp.connect(hp); hp.connect(ac.destination);
+    const nodes = [];
+    [410, 510].forEach((f, i) => {
+      const o = ac.createOscillator();
+      o.type = 'sawtooth';
+      o.frequency.setValueAtTime(f * 0.86, t);
+      o.frequency.exponentialRampToValueAtTime(f, t + 0.06);
+      const g = ac.createGain();
+      g.gain.value = i === 0 ? 0.55 : 0.4;
+      o.connect(g); g.connect(master);
+      o.start(t); o.stop(t + dur);
+      nodes.push(o);
+      // buzz: slight amplitude modulation from the diaphragm
+      const lfo = ac.createOscillator();
+      lfo.type = 'sine';
+      lfo.frequency.value = 47 + i * 6;
+      const lg = ac.createGain();
+      lg.gain.value = 0.09;
+      lfo.connect(lg); lg.connect(g.gain);
+      lfo.start(t); lfo.stop(t + dur);
+      nodes.push(lfo);
+    });
+    this.sound = { nodes, master };
+    this.setState({ playing: name });
+    clearTimeout(this.soundTimer);
+    this.soundTimer = setTimeout(() => this.setState({ playing: null }), dur * 1000);
+  };
+  stopHorn = () => {
+    clearTimeout(this.soundTimer);
+    if (this.sound) {
+      try {
+        const t = this.ac.currentTime;
+        this.sound.master.gain.cancelScheduledValues(t);
+        this.sound.master.gain.setValueAtTime(this.sound.master.gain.value, t);
+        this.sound.master.gain.linearRampToValueAtTime(0, t + 0.05);
+        this.sound.nodes.forEach(n => { try { n.stop(t + 0.06); } catch (err) {} });
+      } catch (err) {}
+      this.sound = null;
+    }
+    if (this.state.playing) this.setState({ playing: null });
+  };
+  componentWillUnmount() { this.stopHorn(); }
+  submit = (e) => {
+    e.preventDefault();
+    const form = e.target;
+    const data = Object.fromEntries(new FormData(form).entries());
+    this.setState({ sending: true, status: '' });
+    fetch('https://formsubmit.co/ajax/' + (this.props.contactEmail ?? 'info@belnex.in'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({ ...data, _subject: 'BELNEX dealer enquiry — ' + (data.firm || data.name), _template: 'table', _captcha: 'false' })
+    }).then(r => r.json()).then(res => {
+      const ok = res.success === 'true' || res.success === true;
+      this.setState({ sending: false, ok, status: ok ? 'Sent — we\u2019ll send the price list shortly.' : 'Could not send. Please email info@belnex.in.' });
+      if (ok) form.reset();
+    }).catch(() => this.setState({ sending: false, ok: false, status: 'Could not send. Please email info@belnex.in.' }));
+  };
+  renderVals() {
+    const accent = this.props.accent ?? '#E3A857';
+    const filter = this.state.filter;
+    const all = this.catalogue();
+    const opts = [
+      { key: 'All', label: 'ALL 12' },
+      { key: 'Disc', label: 'BLX DISC' },
+      { key: 'Wind', label: 'BLX_W WIND TONE' }
+    ];
+    const withSound = (list) => list.map(p => {
+      const on = this.state.playing === p.name;
+      return {
+        ...p,
+        play: this.playHorn(p.name),
+        isPlaying: on,
+        idle: !on
+      };
+    });
+    return {
+      accent,
+      waLink: 'https://wa.me/' + (this.props.whatsapp ?? '918867114854').replace(/[^0-9]/g, ''),
+      products: withSound(filter === 'All' ? all : all.filter(p => p.type === (filter === 'Disc' ? 'DISC' : 'WIND'))),
+      filters: opts.map(o => ({
+        label: o.label,
+        bg: filter === o.key ? accent : 'transparent',
+        fg: filter === o.key ? '#070C18' : '#9BA8C0',
+        border: filter === o.key ? accent : 'rgba(160,185,225,.2)',
+        select: () => this.setState({ filter: o.key })
+      })),
+      submitForm: this.submit,
+      submitLabel: this.state.sending ? 'Sending…' : 'Request price list',
+      statusMsg: this.state.status,
+      statusColor: this.state.ok ? '#8FCB8F' : '#E08080'
+    };
+  }
+}
+</script>
+</body>
+</html>
